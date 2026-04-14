@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="AgregarTarea.css">
+  <title>CampusStation – Crear Tarea</title>
+</head>
+<body class="body">
+
+  <div class="contenedor">
+    <form class="formulario" id="formTarea">
+      <h2>Crear Tarea</h2>
+
+      <!-- Nombre de la tarea -->
+      <label for="nombreTarea">Nombre de la tarea</label>
+      <input type="text" id="nombreTarea" placeholder="Ej: Entrega parcial" required>
+
+      <!-- Referencia (obligatoria) -->
+      <label for="referencia">Referencia <span class="obligatorio">*obligatoria</span></label>
+      <select id="referencia" required>
+        <option value="">Selecciona una referencia</option>
+      </select>
+      <a href="Referencias.html" class="link-ref" id="linkCrearRef">+ Crear nueva referencia</a>
+
+      <!-- Fecha -->
+      <label>Fecha de entrega</label>
+      <div class="fecha-contenedor">
+        <select id="dia" required>
+          <option value="">Día</option>
+        </select>
+        <select id="mes" required>
+          <option value="">Mes</option>
+          <option value="01">Enero</option>
+          <option value="02">Febrero</option>
+          <option value="03">Marzo</option>
+          <option value="04">Abril</option>
+          <option value="05">Mayo</option>
+          <option value="06">Junio</option>
+          <option value="07">Julio</option>
+          <option value="08">Agosto</option>
+          <option value="09">Septiembre</option>
+          <option value="10">Octubre</option>
+          <option value="11">Noviembre</option>
+          <option value="12">Diciembre</option>
+        </select>
+        <select id="anio" required>
+          <option value="">Año</option>
+        </select>
+      </div>
+
+      <!-- Complejidad / color -->
+      <label for="complejidad">Complejidad</label>
+      <select id="complejidad" required>
+        <option value="">Selecciona un nivel</option>
+        <option value="#e53935">Alta (Rojo)</option>
+        <option value="#fb8c00">Media-Alta (Naranja)</option>
+        <option value="#fdd835">Media (Amarillo)</option>
+        <option value="#43a047">Baja (Verde)</option>
+        <option value="#1e88e5">Muy baja (Azul)</option>
+      </select>
+
+      <!-- Descripción -->
+      <label for="descripcionTarea">Descripción</label>
+      <textarea id="descripcionTarea" placeholder="Detalle de la tarea..." rows="3"></textarea>
+
+      <button type="submit">Crear Tarea</button>
+      <a href="Inicio.html" class="volver">Cancelar / Volver</a>
+    </form>
+  </div>
+
+  <script src="AgregarTarea.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.body {
+  min-height: 100vh;
+  background-color: #5a0000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px 40px;
+}
+
+/* Botón volver */
+.volver {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background-color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #5a0000;
+  font-weight: bold;
+  box-shadow: 0 0 6px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+.volver:hover {
+  background-color: #f0d0d0;
+  transform: translateY(-2px);
+}
+
+/* Formulario */
+.formulario {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.35);
+}
+
+.formulario h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #5a0000;
+  font-size: 1.3rem;
+}
+
+.formulario label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 4px;
+  margin-top: 12px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 7px;
+  border: 1.5px solid #ccc;
+  font-size: 0.9rem;
+  transition: border-color 0.2s;
+  resize: vertical;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: #5a0000;
+}
+
+.formulario button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 11px;
+  background-color: #5a0000;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.formulario button:hover {
+  background-color: #800000;
+  transform: translateY(-2px);
+}
+
+/* Lista de referencias */
+.lista-referencias {
+  margin-top: 24px;
+}
+
+.lista-referencias h3 {
+  font-size: 0.9rem;
+  color: #5a0000;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #e0b0b0;
+  padding-bottom: 6px;
+}
+
+.ref-item {
+  background: #fff5f5;
+  border: 1.5px solid #e0b0b0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+.ref-item strong {
+  display: block;
+  color: #5a0000;
+  font-size: 0.92rem;
+  margin-bottom: 3px;
+}
+
+.ref-item span {
+  color: #777;
+  font-size: 0.78rem;
+  text-transform: capitalize;
+}
+
+.ref-item p {
+  margin-top: 4px;
+  color: #555;
+}
+
+.ref-empty {
+  font-size: 0.82rem;
+  color: #aaa;
+  text-align: center;
+  padding: 10px 0;
+}

@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.body {
+  background-color: #0b1d3a;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.contenedor {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.formulario {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 0 24px rgba(0,0,0,0.4);
+}
+
+.formulario h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #0b1d3a;
+  font-size: 1.3rem;
+}
+
+.formulario label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #444;
+  margin-top: 8px;
+}
+
+.obligatorio {
+  color: #c0392b;
+  font-weight: normal;
+  font-size: 0.78rem;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 9px 10px;
+  border: 1.5px solid #ccc;
+  border-radius: 7px;
+  font-size: 0.9rem;
+  transition: border-color 0.2s;
+  resize: vertical;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: #0b1d3a;
+}
+
+/* Fecha */
+.fecha-contenedor {
+  display: flex;
+  gap: 7px;
+}
+
+.fecha-contenedor select {
+  flex: 1;
+  padding: 9px 6px;
+  border: 1.5px solid #ccc;
+  border-radius: 7px;
+  font-size: 0.85rem;
+}
+
+.fecha-contenedor select:focus {
+  outline: none;
+  border-color: #0b1d3a;
+}
+
+/* Link crear referencia */
+.link-ref {
+  font-size: 0.8rem;
+  color: #0b1d3a;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: -2px;
+  margin-bottom: 2px;
+}
+
+.link-ref:hover {
+  text-decoration: underline;
+}
+
+/* Botón principal */
+.formulario button {
+  margin-top: 12px;
+  padding: 11px;
+  background-color: #0b1d3a;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.formulario button:hover {
+  background-color: #163a70;
+  transform: translateY(-2px);
+}
+
+/* Volver */
+.volver {
+  text-align: center;
+  margin-top: 6px;
+  text-decoration: none;
+  color: #0b1d3a;
+  font-weight: bold;
+  font-size: 0.88rem;
+}
+
+.volver:hover {
+  text-decoration: underline;
+}

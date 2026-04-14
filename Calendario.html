@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Calendario.css">
+  <title>CampusStation – Calendario</title>
+
+  <!-- FullCalendar CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <button class="volver" onclick="location.href='Inicio.html'">← Regresar al Inicio</button>
+
+  <h1>Calendario de Tareas</h1>
+
+  <div id="calendar"></div>
+
+  <!-- Modal de detalle de tarea -->
+  <div id="modal" class="modal oculto">
+    <div class="modal-contenido">
+      <button class="modal-cerrar" id="btnCerrarModal">✕</button>
+      <div id="modal-color-bar"></div>
+      <h3 id="modal-titulo"></h3>
+      <p id="modal-fecha"></p>
+      <p id="modal-referencia"></p>
+      <p id="modal-descripcion"></p>
+    </div>
+  </div>
+
+  <!-- FullCalendar JS -->
+  <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+  <script src="Calendario.js"></script>
+</body>
+</html>

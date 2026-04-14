@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Referencias.css">
+  <title>CampusStation – Referencias</title>
+</head>
+<body class="body">
+
+  <a href="Inicio.html" class="volver">← Volver / Cancelar</a>
+
+  <div class="formulario">
+    <h2>Nueva Referencia</h2>
+
+    <form id="formReferencias">
+
+      <!-- Tipo de proyecto -->
+      <label for="tipo">Tipo de proyecto</label>
+      <select id="tipo" required>
+        <option value="">Selecciona un tipo</option>
+        <option value="academico">Académico</option>
+        <option value="personal">Personal</option>
+        <option value="laboral">Laboral</option>
+        <option value="investigacion">Investigación</option>
+        <option value="otro">Otro</option>
+      </select>
+
+      <!-- Nombre de la referencia -->
+      <label for="nombreReferencia">Nombre de la referencia</label>
+      <input type="text" id="nombreReferencia" placeholder="Ej: Proyecto de grado" required>
+
+      <!-- Descripción -->
+      <label for="descripcion">Descripción</label>
+      <textarea id="descripcion" placeholder="Breve descripción de la referencia..." rows="3" required></textarea>
+
+      <button type="submit">Guardar Referencia</button>
+    </form>
+
+    <!-- Lista de referencias guardadas -->
+    <div class="lista-referencias" id="listaReferencias"></div>
+  </div>
+
+  <script src="Referencias.js"></script>
+</body>
+</html>
