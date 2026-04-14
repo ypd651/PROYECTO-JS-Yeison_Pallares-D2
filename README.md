@@ -101,17 +101,7 @@ Facilitar la organización académica de estudiantes mediante una herramienta si
 
 ---
 
-## 🔮 Posibles mejoras futuras
-
-* 🔹 Edición y eliminación de tareas
-* 🔹 Sincronización con base de datos
-* 🔹 Sistema de usuarios/login
-* 🔹 Notificaciones o recordatorios
-* 🔹 Filtros por tipo de tarea o referencia
-
----
-
-## 👨‍💻 Autor
+## 👨‍💻 Autor: YEISON PALLARES DUQUE D2
 
 Proyecto desarrollado como práctica académica para gestión de actividades escolares.
 
